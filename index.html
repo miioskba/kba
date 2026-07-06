@@ -1,0 +1,75 @@
+<!doctype html>
+<html lang="de">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Neuzulassungen Wohnmobile</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <main class="wm-dashboard" id="dashboard">
+    <section class="wm-header">
+      <div>
+        <p class="wm-kicker">FOCUS CARAVANING 2026</p>
+        <h1>Neuzulassungen Wohnmobile</h1>
+      </div>
+      <div class="wm-source">Quelle: Kraftfahrtbundesamt / Berechnungen: MiiOS</div>
+    </section>
+
+    <section class="wm-grid">
+      <aside class="wm-left">
+        <article class="wm-card wm-kpi-card">
+          <div class="wm-label" id="currentPeriod">Aktueller Monat</div>
+          <div class="wm-big" id="currentValue">–</div>
+          <div class="wm-change" id="monthChange">–</div>
+          <p class="wm-note" id="monthCompare">im Vergleich zum Vorjahresmonat</p>
+        </article>
+
+        <article class="wm-card wm-cumulative-card">
+          <div class="wm-label">Vergleich zum Vorjahreszeitraum</div>
+          <div class="wm-row">
+            <span id="cumLabel2026">Jan–Mai 2026</span>
+            <strong id="cum2026">–</strong>
+          </div>
+          <div class="wm-bar"><span id="bar2026"></span></div>
+          <div class="wm-row muted">
+            <span id="cumLabel2025">Jan–Mai 2025</span>
+            <strong id="cum2025">–</strong>
+          </div>
+          <div class="wm-bar soft"><span id="bar2025"></span></div>
+          <div class="wm-pill" id="cumChange">–</div>
+        </article>
+      </aside>
+
+      <section class="wm-card wm-chart-card wm-monthly">
+        <div class="wm-card-head">
+          <div>
+            <h2>Monatliche Entwicklung</h2>
+            <p id="monthlySubtitle">2025 vs. 2026</p>
+          </div>
+          <div class="wm-legend">
+            <span><i class="line-2026"></i>2026</span>
+            <span><i class="line-2025"></i>2025</span>
+          </div>
+        </div>
+        <svg id="monthlyChart" role="img" aria-label="Monatliche Entwicklung der Neuzulassungen"></svg>
+      </section>
+
+      <section class="wm-card wm-chart-card wm-trend">
+        <div class="wm-card-head">
+          <div>
+            <h2>Trend: 6 Jahre</h2>
+            <p>Wohnmobile, inkl. 12-Monatswert</p>
+          </div>
+          <div class="wm-pill secondary" id="trendChange">+2%</div>
+        </div>
+        <svg id="trendChart" role="img" aria-label="6-Jahres-Trend der Neuzulassungen"></svg>
+      </section>
+    </section>
+
+    <footer class="wm-footer">copyright by gsr unternehmensberatung und miios</footer>
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>
